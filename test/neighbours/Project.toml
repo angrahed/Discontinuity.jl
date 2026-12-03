@@ -1,0 +1,10 @@
+[deps]
+Charts = "a742cd1d-7ab8-4948-86e0-63c91f947d36"
+Discontinuity = "8d7bb1b4-5714-4546-8bd7-498b3c0f9f89"
+Test = "8dfed614-e22c-5e08-85e1-65c5234f0b40"
+Wrangle = "f1bced0c-e9ac-4db6-96ef-cc01bb632a19"
+
+[sources]
+Charts = {path = "../../../Charts"}
+Discontinuity = {path = "../.."}
+Wrangle = {path = "../../../Data"}

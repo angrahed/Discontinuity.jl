@@ -1,0 +1,26 @@
+command,seconds,name,value
+rdrobust,    0.610000,tau_cl,      .40314201196329835
+rdrobust,    0.610000,se_tau_rb,     .011775826426737876
+rdrobust,    0.610000,h_l,       .2568875526390349
+rdrobust,    0.610000,b_l,      .38882962373001861
+rdrobust_hc1,    0.163000,tau_cl,      .40317050728233572
+rdrobust_hc1,    0.163000,se_tau_rb,     .011846713194686168
+rdrobust_hc1,    0.163000,h_l,      .25599451609183471
+rdrobust_hc1,    0.163000,b_l,      .38745935531175951
+rdrobust_covs,    0.796000,tau_cl,      .40528695458562825
+rdrobust_covs,    0.796000,se_tau_rb,    .0093921731202900455
+rdrobust_covs,    0.796000,h_l,      .27722520754803581
+rdrobust_covs,    0.796000,b_l,      .42596878603947508
+rdrobust_cr1,    0.254000,tau_cl,      .40345624720122697
+rdrobust_cr1,    0.254000,se_tau_rb,     .012335516980154776
+rdrobust_cr1,    0.254000,h_l,      .24664455125232104
+rdrobust_cr1,    0.254000,b_l,      .37885128925449979
+rdbwselect_all,    1.163000,h_mserd,       .2568875526390349
+rdplot,    0.184000,J_star_l,                    1334
+rdplot,    0.184000,J_star_r,                     881
+rddensity,    0.164000,h_l,       .2503058412160023
+rddensity,    0.164000,T_q,       1.167202505447821
+binsregselect,    0.443000,nbinsdpi,                     170
+binsreg,    0.508000,nbins_by,                     170
+binsqreg,    0.498000,nbins_by,                     170
+binslogit,    0.431000,nbins_by,                     171

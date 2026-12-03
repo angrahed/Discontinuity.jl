@@ -1,0 +1,20 @@
+command,seconds,name,value
+rdrobust,    0.151000,tau_cl,      .44864845296159783
+rdrobust,    0.151000,se_tau_rb,     .037992893605215995
+rdrobust,    0.151000,h_l,      .21917269657307895
+rdrobust,    0.151000,b_l,      .33897125127584082
+rdrobust_hc1,    0.065000,tau_cl,        .448658111145672
+rdrobust_hc1,    0.065000,se_tau_rb,     .037835065655040037
+rdrobust_hc1,    0.065000,h_l,      .21900179497197278
+rdrobust_hc1,    0.065000,b_l,      .33827811769635946
+rdrobust_covs,    0.113000,tau_cl,      .42322445734196923
+rdrobust_covs,    0.113000,se_tau_rb,     .030870790317740288
+rdrobust_covs,    0.113000,h_l,      .25999939872880823
+rdrobust_covs,    0.113000,b_l,      .40244303782909358
+rdrobust_cr1,    0.052000,tau_cl,      .44894710201944343
+rdrobust_cr1,    0.052000,se_tau_rb,     .036604503221432279
+rdrobust_cr1,    0.052000,h_l,      .21566585942685593
+rdrobust_cr1,    0.052000,b_l,        .335530248488353
+rdbwselect_all,    0.135000,h_mserd,      .21917269657307895
+rdplot,    0.050000,J_star_l,                     219
+rdplot,    0.050000,J_star_r,                     135

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-labelledby="title desc">
+  <title id="title">Discontinuity.jl</title>
+  <desc id="desc">A regression-discontinuity plot. Blue dots are binned means of an outcome against a running variable, five bins on each side of a cutoff, which is the dotted purple line. The red and green curves are quadratics fitted to the binned means below and above the cutoff. They reach it at different heights, the red and green dots, and the purple bar between them is the jump the package estimates.</desc>
+  <!-- Written by docs/make_logo.jl; change the numbers there. -->
+  <!-- The cutoff. -->
+  <path d="M256.0 60V452" stroke="#9558B2" stroke-width="9" stroke-linecap="round" stroke-dasharray="0.1 20"/>
+  <!-- The fit below the cutoff and the fit above it. -->
+  <path d="M60.0 381.4Q158.0 369.7 256.0 342.2" fill="none" stroke="#CB3C33" stroke-width="18" stroke-linecap="round"/>
+  <path d="M256.0 177.3Q354.0 146.6 452.0 130.2" fill="none" stroke="#389826" stroke-width="18" stroke-linecap="round"/>
+  <!-- Binned means. -->
+  <g fill="#4063D8"><circle cx="236.4" cy="351.9" r="18"/><circle cx="197.2" cy="342.8" r="18"/><circle cx="158.0" cy="383.4" r="18"/><circle cx="118.8" cy="364.0" r="18"/><circle cx="79.6" cy="380.5" r="18"/><circle cx="275.6" cy="169.5" r="18"/><circle cx="314.8" cy="170.4" r="18"/><circle cx="354.0" cy="130.2" r="18"/><circle cx="393.2" cy="157.8" r="18"/><circle cx="432.4" cy="128.8" r="18"/></g>
+  <!-- The jump at the cutoff, the estimate, between the two limits. -->
+  <path d="M256.0 342.2V177.3" stroke="#9558B2" stroke-width="16" stroke-linecap="round"/>
+  <circle cx="256.0" cy="342.2" r="30" fill="#D5635C" stroke="#CB3C33" stroke-width="7"/>
+  <circle cx="256.0" cy="177.3" r="30" fill="#60AD51" stroke="#389826" stroke-width="7"/>
+</svg>

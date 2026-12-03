@@ -1,0 +1,7 @@
+Manifest.toml
+*.log
+benchmark/data/
+.DS_Store
+.rlib/
+upstream/
+.claude/settings.local.json
